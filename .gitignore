@@ -1,0 +1,21 @@
+# Compiled output
+out/
+*.class
+
+# IDE files
+.idea/
+.eclipse/
+*.iml
+*.iws
+*.ipr
+.classpath
+.project
+.settings/
+nbproject/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
