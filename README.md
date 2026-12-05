@@ -170,7 +170,7 @@ byte[] signature = sig.sign();
    ```
 
 2. **Add dependencies** — place in the `libs/` folder:
-   - `jade.jar` — download from [jade.tilab.com](http://jade.tilab.com/)
+   - `jade.jar` — download from [jade-project.gitlab.io](https://jade-project.gitlab.io/page/)
    - `guava-*.jar` — download from [mvnrepository.com/artifact/com.google.guava](https://mvnrepository.com/artifact/com.google.guava/guava)
 
 3. **Compile**
@@ -249,7 +249,7 @@ Each node GUI exposes **5 task buttons** matching the project specification:
 
 | Library | Purpose | License |
 |---------|---------|---------|
-| [JADE](http://jade.tilab.com/) | Multi-agent platform — agents, ACL messaging, JADE GUI | LGPL 2 |
+| [JADE](https://jade-project.gitlab.io/page/) | Multi-agent platform — agents, ACL messaging, JADE GUI | LGPL 2 |
 | [Google Guava](https://github.com/google/guava) | `Hashing.sha256()` — cryptographic hash utilities | Apache 2.0 |
 
 ---
